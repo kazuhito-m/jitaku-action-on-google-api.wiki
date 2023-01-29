@@ -6,3 +6,4 @@
 
 ### WoL(Wake on Lan) by Java
 
+- https://val90.hatenadiary.org/entry/20090624/1245861049
