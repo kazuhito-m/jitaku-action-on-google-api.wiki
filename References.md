@@ -9,3 +9,7 @@
 
 - https://val90.hatenadiary.org/entry/20090624/1245861049
 - https://eco.senritu.net/ubuntu_wakeonlan/
+
+### ping by java
+
+- https://www.javainthebox.net/laboratory/J2SE1.5/TinyTips/Reachability/Reachability.html
